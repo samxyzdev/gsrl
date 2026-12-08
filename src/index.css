@@ -1,0 +1,16 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-forest: #2f692e;
+  --font-sans: 'Avenir Next', Avenir, 'Segoe UI', sans-serif;
+}
+:root { font-family: var(--font-sans); color: #111d18; background: #fafbf9; font-synthesis: none; -webkit-font-smoothing: antialiased; }
+html { scroll-behavior: smooth; }
+body { margin: 0; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button, select { cursor: pointer; }
+button, input, select { font: inherit; }
+a, button, input, select { outline-offset: 5px; }
+:focus-visible { outline: 2px solid #277c43; }
+svg { flex-shrink: 0; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: 0s !important; } }
